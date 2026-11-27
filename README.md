@@ -10,7 +10,7 @@ Founder of [Artery Systems](https://arterysystems.com). Cybersecurity student at
 
 **[agent-security-audit](https://github.com/talalkashar/agent-security-audit)** makes a coding agent prove the site it built is secure before you ship: 102 checks with evidence and fixes. Skill and MCP server for Claude Code, Codex and Cursor.
 
-**[SystemOne](https://github.com/talalkashar/systemone)** checks the handoff when an agent wants to control a computer, and refuses sensitive surfaces.
+**[jev-brain](https://github.com/talalkashar/jev-brain)** lets any agent be the brain for computer use: the agent decides, a fast small model does the step, and sensitive surfaces are refused.
 
 ### Artery Systems
 
