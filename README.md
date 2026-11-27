@@ -1,23 +1,19 @@
+### Talal Kashar
+
+Founder of [Artery Systems](https://arterysystems.com). Cybersecurity student at George Mason University. I build security tools and the systems businesses run on.
+
+[talal.tech](https://talal.tech) · [LinkedIn](https://www.linkedin.com/in/talalkashar)
+
+### Projects
+
+**[Watchpost](https://github.com/talalkashar/watchpost)** is a SIEM in pure Python with no dependencies: log ingest, explainable detections mapped to MITRE ATT&CK, incident correlation and triage, and a tamper-evident audit log. Sigma rule import is checked against the SigmaHQ corpus. [Live demo](https://watchpost-nxxu.onrender.com)
+
+**[agent-security-audit](https://github.com/talalkashar/agent-security-audit)** makes a coding agent prove the site it built is secure before you ship: 102 checks with evidence and fixes. Skill and MCP server for Claude Code, Codex and Cursor.
+
+**[SystemOne](https://github.com/talalkashar/systemone)** checks the handoff when an agent wants to control a computer, and refuses sensitive surfaces.
+
 ### Artery Systems
 
-Infrastructure for enterprise businesses.
-
-We help enterprise businesses get found, get booked and save time.
-
-**[arterysystems.com](https://arterysystems.com)**
-
-Founded by Talal Kashar, a cybersecurity professional pursuing a Bachelor's degree at George Mason University.
-
-### Security
-
-**[Watchpost](https://github.com/talalkashar/watchpost)** is a SIEM in pure Python with no dependencies: log ingest, explainable detections mapped to MITRE ATT&CK, incident correlation and triage, with a tamper-evident audit log. Sigma rules import is checked against the SigmaHQ corpus, and every push runs lint, CodeQL and tests on Python 3.11 to 3.14.
-
-### What we get done
-
-**Online stores.** We track how long people stay on your site, where they leave and how many of them buy. Then we fix what's costing you sales and report the change in revenue per visit.
-
-**Service businesses.** Your clients book with you directly, deposit paid, and no booking app takes a cut. We track bookings and no-shows and report the change.
-
-### Work with us
+Infrastructure for enterprise businesses. We help enterprise businesses get found, get booked and save time.
 
 [Book a business audit](https://cal.com/artery-systems/intro-call)
