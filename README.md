@@ -6,11 +6,9 @@ Founder of [Artery Systems](https://arterysystems.com). Cybersecurity student at
 
 ### Projects
 
-**[Watchpost](https://github.com/talalkashar/watchpost)** is a SIEM in pure Python with no dependencies: log ingest, explainable detections mapped to MITRE ATT&CK, incident correlation and triage, and a tamper-evident audit log. Sigma rule import is checked against the SigmaHQ corpus. [Live demo](https://watchpost-nxxu.onrender.com)
-
-**[agent-security-audit](https://github.com/talalkashar/agent-security-audit)** makes a coding agent prove the site it built is secure before you ship: 102 checks with evidence and fixes. Skill and MCP server for Claude Code, Codex and Cursor.
-
-**[jev-brain](https://github.com/talalkashar/jev-brain)** lets any agent be the brain for computer use: the agent decides, a fast small model does the step, and sensitive surfaces are refused.
+- **[agent-security-audit](https://github.com/talalkashar/agent-security-audit#quick-start)** reads a web project's source and points to security settings worth fixing. Try the bundled Next.js example to see the file, line and result before and after a change.
+- **[jev-brain](https://github.com/talalkashar/jev-brain#readme)** previews a desktop request. Run the sample to see Notes return a plan and Mail return a refusal. You can try both with the apps closed.
+- **[Watchpost](https://github.com/talalkashar/watchpost#quick-start)** turns sample logs into alerts. Follow 15 failed SSH logins to the rule that flagged them, or [open the read-only console](https://watchpost-nxxu.onrender.com).
 
 ### Artery Systems
 
